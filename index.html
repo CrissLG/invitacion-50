@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Retro Party 50 - Griselda</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Monoton&family=Orbitron:wght@600;800&family=Pacifico&family=Poppins:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body class="bloqueado">
+
+    <!-- AUDIOS -->
+    <audio id="audioSobre" src="IMG/sobre-sonido.mp3"></audio>
+    <audio id="myAudio" src="IMG/cancion.mp3" loop></audio>
+
+    <!-- BOTÓN FLOTANTE DE MÚSICA -->
+    <button id="playBtn" class="btn-musica-flotante" aria-label="Controlar música">⏸</button>
+
+    <!-- PANTALLA 0: ENTRADA RETRO NEÓN -->
+    <div id="pantalla-sobre">
+        <div class="caja-entrada-neon" id="contenedor-sobre">
+            <div class="fila-80-90-entrada">
+                <img src="IMG/80.png" alt="" class="sticker-entrada">
+                <img src="IMG/90.png" alt="" class="sticker-entrada">
+            </div>
+            <span class="tag-retro">80's &amp; 90's EDITION</span>
+            <h2 class="titulo-entrada">Griselda</h2>
+            <p class="sub-entrada">MIS 50 AÑOS</p>
+            <div class="btn-abrir-neon">TOCA PARA ENTRAR</div>
+        </div>
+    </div>
+
+    <!-- FONDO AZUL NOCHE + CONFETI CAYENDO -->
+    <div class="fondo-retro">
+        <div class="confeti-capa">
+            <span class="confeti c1"></span>
+            <span class="confeti c2"></span>
+            <span class="confeti c3"></span>
+            <span class="confeti c4"></span>
+            <span class="confeti c5"></span>
+            <span class="confeti c6"></span>
+            <span class="confeti c7"></span>
+            <span class="confeti c8"></span>
+            <span class="confeti c9"></span>
+            <span class="confeti c10"></span>
+        </div>
+    </div>
+
+    <!-- CONTENEDOR DE 5 PANTALLAS -->
+    <main class="contenedor-retro">
+
+        <!-- PANTALLA 1: PORTADA HAPPY BIRTHDAY -->
+        <section class="tarjeta-neon animar-hoja">
+            <div class="banderines">
+                <span class="b-rosa"></span><span class="b-amarillo"></span><span class="b-cian"></span><span class="b-morado"></span>
+                <span class="b-rosa"></span><span class="b-amarillo"></span><span class="b-cian"></span><span class="b-morado"></span>
+            </div>
+
+            <img src="IMG/corona.png" alt="" class="tiara-top">
+            <img src="IMG/nota musical.png" alt="" class="esquina-sticker top-left">
+            <img src="IMG/80.png" alt="" class="esquina-sticker top-right">
+
+            <!-- GLOBOS METIDOS EN LOS BORDES -->
+            <img src="IMG/globo plomo.png" alt="" class="globo-borde izq-arriba">
+            <img src="IMG/globo azul.png" alt="" class="globo-borde izq-abajo">
+            <img src="IMG/globo plomo.png" alt="" class="globo-borde der-arriba">
+            <img src="IMG/globo negro.png" alt="" class="globo-borde der-medio">
+            <img src="IMG/globo naranja.png" alt="" class="globo-borde der-abajo">
+
+            <div class="marco-neon"></div>
+
+            <div class="contenido-retro">
+                <h2 class="neon-amarillo titulo-hb">HAPPY<br>BIRTHDAY</h2>
+
+                <div class="bloque-foto-50">
+                    <div class="marco-foto-rect">
+                        <img src="IMG/foto-portada.jpg" alt="Griselda" class="foto-griselda">
+                    </div>
+                    <div class="columna-50">
+                        <div class="numero-50-neon">50</div>
+                        <span class="anos-neon">AÑOS</span>
+                    </div>
+                </div>
+
+                <h1 class="nombre-neon-rosa">Griselda</h1>
+            </div>
+
+            <img src="IMG/90.png" alt="" class="esquina-sticker bottom-left">
+            <img src="IMG/retro-1.png" alt="" class="esquina-sticker bottom-right">
+        </section>
+
+        <!-- PANTALLA 2: DEDICATORIA -->
+        <section class="tarjeta-neon animar-hoja">
+            <div class="banderines">
+                <span class="b-rosa"></span><span class="b-amarillo"></span><span class="b-cian"></span><span class="b-morado"></span>
+                <span class="b-rosa"></span><span class="b-amarillo"></span><span class="b-cian"></span><span class="b-morado"></span>
+            </div>
+
+            <img src="IMG/corona.png" alt="" class="tiara-top">
+            <img src="IMG/nota musical.png" alt="" class="esquina-sticker top-left">
+            <img src="IMG/dance.png" alt="" class="esquina-sticker top-right">
+
+            <!-- GLOBOS METIDOS EN LOS BORDES -->
+            <img src="IMG/globo azul.png" alt="" class="globo-borde izq-arriba">
+            <img src="IMG/globo plomo.png" alt="" class="globo-borde izq-abajo">
+            <img src="IMG/globo plomo.png" alt="" class="globo-borde der-arriba">
+            <img src="IMG/globo azul.png" alt="" class="globo-borde der-medio">
+            <img src="IMG/globo naranja.png" alt="" class="globo-borde der-abajo">
+
+            <div class="marco-neon"></div>
+
+            <div class="contenido-retro">
+                <h2 class="nombre-neon-rosa chico">Griselda</h2>
+
+                <div class="caja-frase-neon">
+                    <p class="frase-retro texto-maquina" data-texto="Los momentos más felices de nuestras vidas se vuelven aún más gratos cuando tenemos la bendición de compartirlos con familiares y amigos. Y por eso... ¡Acompáñame en este día tan especial para mí!"></p>
+                </div>
+            </div>
+
+            <img src="IMG/copas.png" alt="" class="esquina-sticker bottom-left">
+            <img src="IMG/retro-2.png" alt="" class="esquina-sticker bottom-right">
+        </section>
+
+        <!-- PANTALLA 3: RETRO PARTY - FECHA, HORA Y DIRECCIÓN (SIN MAPA) -->
+        <section class="tarjeta-neon animar-hoja">
+            <div class="banderines">
+                <span class="b-rosa"></span><span class="b-amarillo"></span><span class="b-cian"></span><span class="b-morado"></span>
+                <span class="b-rosa"></span><span class="b-amarillo"></span><span class="b-cian"></span><span class="b-morado"></span>
+            </div>
+
+            <img src="IMG/corona.png" alt="" class="tiara-top">
+            <img src="IMG/80.png" alt="" class="esquina-sticker top-left">
+            <img src="IMG/90.png" alt="" class="esquina-sticker top-right">
+
+            <!-- GLOBOS METIDOS EN LOS BORDES -->
+            <img src="IMG/globo plomo.png" alt="" class="globo-borde izq-arriba">
+            <img src="IMG/globo naranja.png" alt="" class="globo-borde izq-abajo">
+            <img src="IMG/globo azul.png" alt="" class="globo-borde der-arriba">
+            <img src="IMG/globo negro.png" alt="" class="globo-borde der-medio">
+            <img src="IMG/globo naranja.png" alt="" class="globo-borde der-abajo">
+
+            <div class="marco-neon"></div>
+
+            <div class="contenido-retro">
+                <div class="logo-retro-party">
+                    <span class="txt-retro">RETRO</span>
+                    <span class="txt-party">Party</span>
+                </div>
+
+                <div class="franja-punteada">Se realizará el día:</div>
+
+                <div class="grilla-punteada">
+                    <div class="col-dato">
+                        <span class="dato-sec">SÁBADO</span>
+                        <span class="dato-grande">05</span>
+                        <span class="dato-sec">DICIEMBRE</span>
+                    </div>
+                    <div class="linea-punteada-vert"></div>
+                    <div class="col-dato">
+                        <span class="dato-sec">HORA</span>
+                        <span class="dato-grande">7:30</span>
+                        <span class="dato-sec">PM</span>
+                    </div>
+                </div>
+
+                <!-- CUENTA REGRESIVA -->
+                <div class="contador-neon" id="countdown">
+                    <div class="box-t"><span id="days">00</span><small>DÍAS</small></div>
+                    <span class="sep-n">:</span>
+                    <div class="box-t"><span id="hours">00</span><small>HRS</small></div>
+                    <span class="sep-n">:</span>
+                    <div class="box-t"><span id="minutes">00</span><small>MIN</small></div>
+                    <span class="sep-n">:</span>
+                    <div class="box-t"><span id="seconds">00</span><small>SEG</small></div>
+                </div>
+
+                <!-- DIRECCIÓN SIN BOTÓN DE MAPA -->
+                <div class="bloque-lugar-retro">
+                    <span class="etiqueta-lugar-neon">📍 LUGAR DEL EVENTO</span>
+                    <p class="direccion-retro">Grupo G Mz. G Lote 6<br>Horacio Zevallos Gámez</p>
+                    <p class="ref-retro">Ref. Paradero Bandera</p>
+                </div>
+            </div>
+
+            <img src="IMG/retro-1.png" alt="" class="esquina-sticker bottom-left">
+            <img src="IMG/retro-2.png" alt="" class="esquina-sticker bottom-right">
+        </section>
+
+        <!-- PANTALLA 4: GALERÍA DE RECUERDOS (FOTO 1 Y FOTO 2) -->
+        <section class="tarjeta-neon animar-hoja">
+            <div class="banderines">
+                <span class="b-rosa"></span><span class="b-amarillo"></span><span class="b-cian"></span><span class="b-morado"></span>
+                <span class="b-rosa"></span><span class="b-amarillo"></span><span class="b-cian"></span><span class="b-morado"></span>
+            </div>
+
+            <img src="IMG/corona.png" alt="" class="tiara-top">
+            <img src="IMG/nota musical.png" alt="" class="esquina-sticker top-left">
+            <img src="IMG/dance.png" alt="" class="esquina-sticker top-right">
+
+            <!-- GLOBOS METIDOS EN LOS BORDES -->
+            <img src="IMG/globo azul.png" alt="" class="globo-borde izq-arriba">
+            <img src="IMG/globo plomo.png" alt="" class="globo-borde izq-abajo">
+            <img src="IMG/globo negro.png" alt="" class="globo-borde der-arriba">
+            <img src="IMG/globo naranja.png" alt="" class="globo-borde der-abajo">
+
+            <div class="marco-neon"></div>
+
+            <div class="contenido-retro">
+                <p class="frase-galeria-neon">Porque la vida se disfruta,<br>se celebra y se comparte</p>
+
+                <div class="galeria-retro">
+                    <div class="polaroid-neon p1">
+                        <img src="IMG/foto-1.jpg" alt="Griselda recuerdo 1">
+                    </div>
+                    <div class="polaroid-neon p2">
+                        <img src="IMG/foto-2.jpg" alt="Griselda recuerdo 2">
+                    </div>
+                </div>
+            </div>
+
+            <img src="IMG/80.png" alt="" class="esquina-sticker bottom-left">
+            <img src="IMG/90.png" alt="" class="esquina-sticker bottom-right">
+        </section>
+
+        <!-- PANTALLA 5: CIERRE, VESTIMENTA Y CONFIRMACIÓN -->
+        <section class="tarjeta-neon animar-hoja">
+            <div class="banderines">
+                <span class="b-rosa"></span><span class="b-amarillo"></span><span class="b-cian"></span><span class="b-morado"></span>
+                <span class="b-rosa"></span><span class="b-amarillo"></span><span class="b-cian"></span><span class="b-morado"></span>
+            </div>
+
+            <img src="IMG/corona.png" alt="" class="tiara-top">
+            <img src="IMG/retro-2.png" alt="" class="esquina-sticker top-left">
+            <img src="IMG/nota musical.png" alt="" class="esquina-sticker top-right">
+
+            <!-- GLOBOS METIDOS EN LOS BORDES -->
+            <img src="IMG/globo plomo.png" alt="" class="globo-borde izq-arriba">
+            <img src="IMG/globo azul.png" alt="" class="globo-borde izq-abajo">
+            <img src="IMG/globo plomo.png" alt="" class="globo-borde der-arriba">
+            <img src="IMG/globo azul.png" alt="" class="globo-borde der-medio">
+            <img src="IMG/globo negro.png" alt="" class="globo-borde der-abajo">
+
+            <div class="marco-neon"></div>
+
+            <div class="contenido-retro">
+                <h2 class="neon-amarillo titulo-esperamos">TE ESPERAMOS...</h2>
+
+                <div class="badge-vestimenta">
+                    VESTIMENTA: <span>A TU ESTILO</span>
+                </div>
+
+                <div class="contenedor-bailarines">
+                    <img src="IMG/bailarines.png" alt="A bailar" class="img-bailarines">
+                </div>
+
+                <h3 class="no-faltes-neon">¡No Faltes!</h3>
+
+                <a href="https://wa.me/51934984504?text=Hola%20Griselda,%20confirmo%20mi%20asistencia%20a%20tu%20Retro%20Party%20de%2050%20a%C3%B1os%20este%20s%C3%A1bado%2005%20de%20diciembre.%20Mi%20nombre%20es:%20" target="_blank" class="btn-neon-accion rosa">CONFIRMAR ASISTENCIA</a>
+            </div>
+
+            <img src="IMG/dance.png" alt="" class="esquina-sticker bottom-left">
+            <img src="IMG/copas.png" alt="" class="esquina-sticker bottom-right">
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
